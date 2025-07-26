@@ -2,13 +2,11 @@
 
 Welcome to the comprehensive documentation for **RadioPro Automation** - professional browser-based radio automation software trusted by **10,000+ radio stations worldwide**.
 
-![RadioPro Logo](https://your-logo-url-here.png)
-
 ## 🎵 About RadioPro Automation
 
 RadioPro Automation is enterprise-grade radio broadcasting software that provides:
 - **Professional Auto Scheduler** with Real-time Rotation Mode
-- **Dual Audio Players** with crossfading capabilities
+- **Dual Audio Players** with crossfading capabilities  
 - **Voice Recording Studio** with background music integration
 - **Administrator Panel** with system monitoring
 - **Multi-Platform Streaming** (Shoutcast, Icecast, Live365)
@@ -16,7 +14,7 @@ RadioPro Automation is enterprise-grade radio broadcasting software that provide
 ## 📊 Global Impact
 
 - ✅ **10,000+ Radio Stations** using our platform
-- ✅ **50+ Countries** served worldwide
+- ✅ **50+ Countries** served worldwide  
 - ✅ **99.9% Uptime** reliability
 - ✅ **24/7 Professional Support**
 
@@ -26,6 +24,7 @@ RadioPro Automation is enterprise-grade radio broadcasting software that provide
 - **[Installation Guide](Installation)** - Get started quickly
 - **[User Manual](User-Manual)** - Complete feature guide
 - **[API Documentation](API-Documentation)** - Integration specs
+- **[Enterprise Support](Enterprise-Support)** - Professional services
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## 🏢 Professional Support
